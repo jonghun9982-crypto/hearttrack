@@ -7,6 +7,7 @@
      Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>하트트랙 • HeartTrack</title>
+    <script src="ga.js"></script>
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -753,6 +754,17 @@
                     <button onclick="clearAllData()" class="w-full flex items-center justify-center gap-x-2 py-3 text-sm font-semibold text-red-500 hover:bg-red-50 border border-red-100 rounded-2xl">
                         <i class="fa-solid fa-trash"></i> <span>모든 데이터 삭제</span>
                     </button>
+                </div>
+                
+                <div class="pt-2 border-t">
+                    <label for="gaOpt" class="flex items-center justify-between gap-x-4 cursor-pointer">
+                        <span>
+                            <span class="text-sm font-semibold block">내 기기 분석 제외</span>
+                            <span class="text-xs text-slate-500 block">켜 두면 이 기기의 사용 기록은 통계에서 빠져요</span>
+                        </span>
+                        <input id="gaOpt" type="checkbox" role="switch" class="w-5 h-5 accent-rose-500 flex-none">
+                    </label>
+                    <p class="text-xs text-slate-500 mt-3">앱 개선을 위해 Google Analytics로 화면 방문과 버튼 사용 횟수만 세요. 이때 쿠키를 써요. 심박 기록 내용은 보내지 않고, 광고에도 쓰지 않아요.</p>
                 </div>
             </div>
             
